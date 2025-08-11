@@ -1,0 +1,14 @@
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.AssemblyInfoInputs.cache
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.AssemblyInfo.cs
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\bin\Debug\net9.0\6.AsyncProgram.exe
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\bin\Debug\net9.0\6.AsyncProgram.deps.json
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\bin\Debug\net9.0\6.AsyncProgram.runtimeconfig.json
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\bin\Debug\net9.0\6.AsyncProgram.dll
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\bin\Debug\net9.0\6.AsyncProgram.pdb
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.dll
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\refint\6.AsyncProgram.dll
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.pdb
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\6.AsyncProgram.genruntimeconfig.cache
+C:\Users\dell\Desktop\work\c#\6.AsyncProgram\obj\Debug\net9.0\ref\6.AsyncProgram.dll

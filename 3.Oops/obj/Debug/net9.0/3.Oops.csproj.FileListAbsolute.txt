@@ -1,0 +1,14 @@
+C:\Users\dell\Desktop\work\c#\3.Oops\bin\Debug\net9.0\3.Oops.exe
+C:\Users\dell\Desktop\work\c#\3.Oops\bin\Debug\net9.0\3.Oops.deps.json
+C:\Users\dell\Desktop\work\c#\3.Oops\bin\Debug\net9.0\3.Oops.runtimeconfig.json
+C:\Users\dell\Desktop\work\c#\3.Oops\bin\Debug\net9.0\3.Oops.dll
+C:\Users\dell\Desktop\work\c#\3.Oops\bin\Debug\net9.0\3.Oops.pdb
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.AssemblyInfoInputs.cache
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.AssemblyInfo.cs
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.dll
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\refint\3.Oops.dll
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.pdb
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\3.Oops.genruntimeconfig.cache
+C:\Users\dell\Desktop\work\c#\3.Oops\obj\Debug\net9.0\ref\3.Oops.dll
